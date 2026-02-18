@@ -1,0 +1,100 @@
+📌 Project Overview
+
+This project analyzes a chocolate company's sales dataset to identify key revenue drivers, product performance, regional trends, and salesperson efficiency.
+
+The objective is to use data analysis techniques to generate actionable business insights that help increase revenue and improve sales performance.
+
+🎯 Business Problem
+
+The company lacks clear visibility into:
+
+Top performing products
+
+High and low revenue countries
+
+Sales trends across months and years
+
+Salesperson performance
+
+Revenue distribution patterns
+
+The goal is to analyze historical sales data and provide data-driven recommendations for growth.
+
+🛠 Tools & Technologies Used
+
+Microsoft Excel – Data Cleaning & Pivot Analysis
+
+MySQL – Business Query Analysis
+
+GitHub – Project Documentation
+
+📂 Dataset Information
+
+The dataset includes:
+
+Sales Person
+
+Country
+
+Product
+
+Date
+
+Amount (in $)
+
+Boxes Shipped
+
+Month
+
+Year
+
+Total Amount (in $)
+
+Each row represents a sales transaction.
+
+🧹 Data Cleaning (Excel)
+
+Performed the following steps:
+
+Removed duplicate records
+
+Handled missing values
+
+Standardized text fields
+
+Corrected date formats
+
+Created derived columns (Month, Year)
+
+📊 Key Insights
+
+Identified top revenue-generating products
+
+Found high-performing and underperforming countries
+
+Detected seasonal sales patterns
+
+Evaluated salesperson contribution to total revenue
+
+📈 Business Recommendations
+
+Focus marketing efforts on high-margin products
+
+Improve strategies in low-performing regions
+
+Reward top-performing salespersons
+
+Prepare inventory during peak sales months
+
+🚀 Project Outcome
+
+This project demonstrates the ability to:
+
+Clean and structure raw business data
+
+Write SQL queries for business analysis
+
+Translate data into actionable insights
+
+Present findings in a structured analytical format
+
